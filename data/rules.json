@@ -1,0 +1,14 @@
+[
+  {
+    "rule_id": "AE01",
+    "desc": "AE end date < start date",
+    "domain": "AE",
+    "condition": "AEENDT < AESTDT"
+  },
+  {
+    "rule_id": "LB01",
+    "desc": "LB value missing for abnormal result",
+    "domain": "LB",
+    "condition": "LBSTAT == 'ABNORMAL' and (LBORRES == '' or LBORRES.isnull())"
+  }
+]
